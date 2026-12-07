@@ -1,0 +1,27 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f8f9fa;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+.hero-img {
+    height: 400px;
+    object-fit: cover;
+}
+
+.card-img-box {
+    height: 190px;
+    object-fit: cover;
+    background-color: #fff;
+}
+
+.footer-map {
+    height: 140px;
+    width: 100%;
+    object-fit: cover;
+}
